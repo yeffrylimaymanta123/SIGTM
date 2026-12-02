@@ -1,5 +1,6 @@
 streamlit
-pandas
-scikit-learn==1.9.1
+pandas==2.2.3
+scikit-learn==1.6.1
 matplotlib
 joblib
+tensorflow==2.16.1
